@@ -9,7 +9,7 @@ RAIZ = Path(__file__).parents[1]
 FIGURAS = Path(__file__).parent / "figuras"
 TITULO = "Previsão da procura e definição da produção diária em padarias e rotisserias"
 AUTOR, ANO = "César Macieira", "2026"
-APP = "https://producao-padaria.streamlit.app"
+APP = "https://fornada-de-amanha.streamlit.app"
 REPO = "https://github.com/cesarmacieira/producao-padaria"
 OBJETIVO = "Relatório técnico do piloto de definição da produção diária em padarias e rotisserias, com o método, os dados, a validação e os resultados."
 

@@ -2,7 +2,7 @@
 
 César Macieira, 2026
 
-**Aplicativo:** https://producao-padaria.streamlit.app  
+**Aplicativo:** https://fornada-de-amanha.streamlit.app  
 **Relatório técnico:** [PDF](documentacao/relatorio_tecnico.pdf) e [Word](documentacao/relatorio_tecnico.docx)
 
 ## Resumo
