@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+# Bases brutas e intermediárias: refeitas pelas etapas 01 a 05
+data/
+exp/
+~$*
+# O aplicativo só usa o modelo final
+modelos/*
+!modelos/app/

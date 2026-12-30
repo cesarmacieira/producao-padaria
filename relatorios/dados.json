@@ -1,0 +1,29 @@
+{
+ "francesa": {
+  "lojas": 1,
+  "itens": 126,
+  "inicio": "2021-01-02",
+  "fim": "2022-09-30",
+  "dias": 637,
+  "linhas": 80262,
+  "unidades": 321879.0
+ },
+ "rede": {
+  "lojas": 35,
+  "itens": 3,
+  "inicio": "2016-01-02",
+  "fim": "2019-04-30",
+  "dias": 1215,
+  "linhas": 127575,
+  "unidades": 12761773.623
+ },
+ "restaurante": {
+  "lojas": 1,
+  "itens": 7,
+  "inicio": "2013-10-04",
+  "fim": "2015-11-07",
+  "dias": 765,
+  "linhas": 5355,
+  "unidades": 95429.0
+ }
+}
